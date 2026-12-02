@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jug Bay References</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, scholarly, made for a phone held up at a poster session.
+   IDEA: the reference card pinned beside a field-station poster.
+   PICTURE: a tidal freshwater marsh at the waterline, grasses over layered tide bands.
+   COLOUR and TYPE: marsh green field, white paper, sedge-gold accent; Newsreader titles, Public Sans text.
+   LAYOUT: green scene band, then a single readable column of hanging-indent citations. */
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#0d1a16);--ink:light-dark(#14211c,#e6efe9);--mute:light-dark(#53645c,#9db3a8);
+  --marsh:light-dark(#1d4a3a,#12352a);--marsh2:light-dark(#2f6b52,#1d4d3c);--water:light-dark(#3e6f7c,#244b56);
+  --gold:light-dark(#b8891a,#d8ac3e);--line:light-dark(#dde6e1,#22362e);--chip:light-dark(#eef4f0,#16271f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+.hero{background:var(--marsh);color:#f2f7f3;position:relative;overflow:hidden}
+.hero .in{max-width:760px;margin:0 auto;padding:clamp(28px,6vw,56px) max(5vw,18px) 0;position:relative;z-index:1}
+.kicker{font-size:14px;color:#cfe0d6;margin:0 0 8px}
+h1{font:600 clamp(32px,7vw,48px)/1.05 Newsreader,Georgia,serif;margin:0;text-wrap:balance}
+.sub{margin:12px 0 0;max-width:52ch;color:#d9e7de}
+.scene{display:block;width:100%;height:clamp(110px,22vw,170px);margin-top:18px}
+main{max-width:760px;margin:0 auto;padding:24px max(5vw,18px) 56px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;position:sticky;top:0;background:var(--bg);padding:12px 0;z-index:2;border-bottom:1px solid var(--line)}
+.tools input{flex:1 1 220px;font:16px "Public Sans",sans-serif;padding:11px 14px;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--chip);color:var(--ink)}
+.tools input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+button{font:600 15px "Public Sans",sans-serif;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--marsh2);background:transparent;color:var(--ink);cursor:pointer}
+.count{font-size:14px;color:var(--mute);width:100%}
+ol{list-style:none;padding:0;margin:8px 0 0}
+li{padding:18px 0 18px 1.6em;text-indent:-1.6em;border-bottom:1px solid var(--line)}
+li .yr{font-weight:600}
+li i{font-style:italic}
+.links{text-indent:0;margin-top:8px;display:flex;flex-wrap:wrap;gap:8px}
+.links a{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:999px;background:var(--chip);color:var(--ink);text-decoration:none;font-size:14px;font-weight:600;border:1px solid var(--line)}
+.links a.doi{border-color:var(--gold)}
+.links a:hover{background:var(--line)}
+mark{background:light-dark(#f6e7b8,#5a4a17);color:inherit;border-radius:3px}
+.empty{padding:28px 0;color:var(--mute)}
+footer{font-size:14px;color:var(--mute);margin-top:28px}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--marsh);color:#fff;padding:10px 18px;border-radius:999px;font-size:15px;opacity:0;transition:opacity .25s;pointer-events:none}
+.toast.on{opacity:1}
+@media(prefers-reduced-motion:reduce){.sway{animation:none!important}.toast{transition:none}}
+@keyframes sway{0%,100%{transform:rotate(-1.5deg)}50%{transform:rotate(1.5deg)}}
+.sway{transform-box:fill-box;transform-origin:50% 100%;animation:sway 6s ease-in-out infinite}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="in">
+    <p class="kicker">ENVS 6011 · Group 13 research poster</p>
+    <h1>Jug Bay tidal marsh: references</h1>
+    <p class="sub">Every source cited on the poster, in APA style. Tap a link to open the article or look it up.</p>
+  </div>
+  <svg class="scene" viewBox="0 0 1200 170" preserveAspectRatio="none" aria-hidden="true">
+    <defs>
+      <linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4f8796"/><stop offset="1" stop-color="#244b56"/></linearGradient>
+      <path id="g" d="M0 0 C2 -30 6 -55 4 -80 C8 -55 9 -30 8 0 Z"/>
+    </defs>
+    <path d="M0 120 C200 108 380 126 600 116 C820 106 1000 124 1200 112 V170 H0Z" fill="url(#w)"/>
+    <path d="M0 136 C240 128 460 142 700 134 C900 128 1060 140 1200 132" stroke="#a9cdd6" stroke-opacity=".5" stroke-width="2" fill="none"/>
+    <path d="M0 152 C220 146 480 158 720 150 C940 144 1080 154 1200 148" stroke="#a9cdd6" stroke-opacity=".3" stroke-width="2" fill="none"/>
+    <path d="M0 110 C160 92 300 104 460 96 C600 90 700 104 820 100 C960 94 1080 104 1200 98 V122 C1000 130 820 112 600 120 C380 128 200 112 0 124Z" fill="#2f6b52"/>
+    <g id="grass" fill="#5f9a6e"></g>
+    <g id="grass2" fill="#8cbf86"></g>
+    <g id="cat" fill="#7a5326"></g>
+  </svg>
+</header>
+<main>
+  <div class="tools">
+    <input id="q" type="search" placeholder="Search authors, titles, journals" aria-label="Search references">
+    <button id="copy" type="button">Copy all</button>
+    <div class="count" id="count" aria-live="polite"></div>
+  </div>
+  <ol id="list"></ol>
+  <footer>Sorted alphabetically by first author. “Find article” links open a Google Scholar search for that title.</footer>
+</main>
+<div class="toast" id="toast" role="status"></div>
+<script>
+{
+const R=[{"a": "Baldwin, A. H., Egnotovich, M. S., & Clarke, E.", "y": "2001", "t": "Hydrologic change and vegetation of tidal freshwater marshes: Field, greenhouse, and seed-bank experiments", "j": "Wetlands", "v": "21", "i": "4", "p": "519–531", "d": ""}, {"a": "Craft, C., Clough, J., Ehman, J., Joye, S., Park, R., Pennings, S., Guo, H., & Machmuller, M.", "y": "2009", "t": "Forecasting the effects of accelerated sea-level rise on tidal marsh ecosystem services", "j": "Frontiers in Ecology and the Environment", "v": "7", "i": "2", "p": "73–78", "d": ""}, {"a": "Delgado, P., Hensel, P. F., Swarth, C. W., Ceroni, M., & Boumans, R.", "y": "2013", "t": "Sustainability of a tidal freshwater marsh exposed to a long-term hydrologic barrier and sea level rise", "j": "Estuaries and Coasts", "v": "36", "i": "3", "p": "585–594", "d": "https://doi.org/10.1007/s12237-013-9587-2"}, {"a": "Delgado, P., Hensel, P., & Baldwin, A.", "y": "2018", "t": "Understanding the impacts of climate change: An analysis of inundation, marsh elevation, and plant communities in a tidal freshwater marsh", "j": "Estuaries and Coasts", "v": "41", "i": "1", "p": "25–35", "d": "https://doi.org/10.1007/s12237-017-0342-y"}, {"a": "Delgado, P., Howard, N., & Waters, D.", "y": "2024", "t": "Understanding the fate of Jug Bay tidal freshwater marshes under current relative sea level rise conditions", "j": "Estuaries and Coasts", "v": "47", "i": "7", "p": "1857–1876", "d": "https://doi.org/10.1007/s12237-024-01328-9"}, {"a": "Dornelas, M., Gotelli, N. J., McGill, B., Shimadzu, H., Moyes, F., Sievers, C., & Magurran, A. E.", "y": "2014", "t": "Assemblage time series reveal biodiversity change but not systematic loss", "j": "Science", "v": "344", "i": "6181", "p": "296–299", "d": ""}, {"a": "Ganju, N. K., Defne, Z., Kirwan, M. L., Fagherazzi, S., D'Alpaos, A., & Carniello, L.", "y": "2017", "t": "Spatially integrative metrics reveal hidden vulnerability of microtidal salt marshes", "j": "Nature Communications", "v": "8", "i": "", "p": "14156", "d": ""}, {"a": "Hillebrand, H., Blasius, B., Borer, E. T., Chase, J. M., Downing, J. A., Eriksson, B. K., Filstrup, C. T., Harpole, W. S., Hodapp, D., Larsen, S., Lewandowska, A. M., Seabloom, E. W., Van de Waal, D. B., & Ryabov, A. B.", "y": "2018", "t": "Biodiversity change is uncoupled from species richness trends: Consequences for conservation and monitoring", "j": "Journal of Applied Ecology", "v": "55", "i": "1", "p": "169–184", "d": ""}, {"a": "Kirwan, M. L., & Megonigal, J. P.", "y": "2013", "t": "Tidal wetland stability in the face of human impacts and sea-level rise", "j": "Nature", "v": "504", "i": "7478", "p": "53–60", "d": ""}, {"a": "McKee, K. L., & Mendelssohn, I. A.", "y": "1989", "t": "Response of a freshwater marsh plant community to increased salinity and increased water level", "j": "Aquatic Botany", "v": "34", "i": "4", "p": "301–316", "d": ""}, {"a": "Morris, J. T., Sundareshwar, P. V., Nietch, C. T., Kjerfve, B., & Cahoon, D. R.", "y": "2002", "t": "Responses of coastal wetlands to rising sea level", "j": "Ecology", "v": "83", "i": "10", "p": "2869–2877", "d": ""}, {"a": "Neubauer, S. C.", "y": "2013", "t": "Ecosystem responses of a tidal freshwater marsh experiencing saltwater intrusion and altered hydrology", "j": "Estuaries and Coasts", "v": "36", "i": "3", "p": "491–507", "d": "https://doi.org/10.1007/s12237-011-9455-x"}, {"a": "Peterson, J. E., & Baldwin, A. H.", "y": "2004", "t": "Seedling emergence from seed banks of tidal freshwater wetlands: Response to inundation and sedimentation", "j": "Aquatic Botany", "v": "78", "i": "3", "p": "243–254", "d": ""}, {"a": "Sallenger, A. H., Doran, K. S., & Howd, P. A.", "y": "2012", "t": "Hotspot of accelerated sea-level rise on the Atlantic coast of North America", "j": "Nature Climate Change", "v": "2", "i": "12", "p": "884–888", "d": ""}, {"a": "Sharpe, P. J., & Baldwin, A. H.", "y": "2009", "t": "Patterns of wetland plant species richness across estuarine gradients of Chesapeake Bay", "j": "Wetlands", "v": "29", "i": "1", "p": "225–235", "d": ""}, {"a": "Swarth, C. W., Delgado, P., & Whigham, D. F.", "y": "2013", "t": "Vegetation dynamics in a tidal freshwater wetland: A long-term study at differing scales", "j": "Estuaries and Coasts", "v": "36", "i": "3", "p": "559–574", "d": "https://doi.org/10.1007/s12237-012-9568-x"}, {"a": "Weston, N. B.", "y": "2014", "t": "Declining sediments and rising seas: An unfortunate convergence for tidal wetlands", "j": "Estuaries and Coasts", "v": "37", "i": "1", "p": "1–23", "d": ""}, {"a": "Willis, J. M., & Hester, M. W.", "y": "2004", "t": "Interactive effects of salinity, flooding, and soil type on Panicum hemitomon", "j": "Wetlands", "v": "24", "i": "1", "p": "43–50", "d": ""}];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const plain=r=>`${r.a} (${r.y}). ${r.t}. ${r.j}, ${r.v}${r.i?`(${r.i})`:''}, ${r.p}.${r.d?' '+r.d:''}`;
+const hi=(s,q)=>{const e=esc(s);if(!q)return e;const qe=esc(q).replace(/[.*+?^${}()|[\]\\]/g,'\\$&');return e.replace(new RegExp(qe,'gi'),m=>`<mark>${m}</mark>`)};
+const list=document.getElementById('list'),q=document.getElementById('q'),count=document.getElementById('count');
+function render(){
+  const term=q.value.trim();const t=term.toLowerCase();
+  const rows=R.filter(r=>!t||plain(r).toLowerCase().includes(t));
+  count.textContent=term?`${rows.length} of ${R.length} references`:`${R.length} references`;
+  list.innerHTML=rows.length?rows.map(r=>{
+    const sch='https://scholar.google.com/scholar?q='+encodeURIComponent(`"${r.t}"`);
+    return `<li>${hi(r.a,term)} <span class="yr">(${esc(r.y)})</span>. ${hi(r.t,term)}. <i>${hi(r.j,term)}</i>, <i>${esc(r.v)}</i>${r.i?`(${esc(r.i)})`:''}, ${esc(r.p)}.${r.d?` <span>${esc(r.d)}</span>`:''}
+      <div class="links">${r.d?`<a class="doi" href="${esc(r.d)}" target="_blank" rel="noopener">Open article (DOI)</a>`:''}<a href="${sch}" target="_blank" rel="noopener">Find article</a></div></li>`}).join('')
+    :`<div class="empty">No references match “${esc(term)}”.</div>`;
+}
+q.addEventListener('input',render);
+const toast=document.getElementById('toast');
+const show=m=>{toast.textContent=m;toast.classList.add('on');setTimeout(()=>toast.classList.remove('on'),1800)};
+document.getElementById('copy').addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText(R.map(plain).join('\n\n'));show('All references copied')}
+  catch(e){show('Copy was blocked by the browser')}
+});
+const ns='http://www.w3.org/2000/svg';
+const plant=(id,n,h0,h1,seed)=>{const g=document.getElementById(id);let s=seed;const rnd=()=>(s=(s*9301+49297)%233280)/233280;
+  for(let k=0;k<n;k++){const u=document.createElementNS(ns,'use');u.setAttribute('href','#g');const x=rnd()*1200,sc=h0+rnd()*(h1-h0),y=104+rnd()*14;
+    u.setAttribute('transform',`translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${(sc*.6).toFixed(2)} ${sc.toFixed(2)}) rotate(${(rnd()*16-8).toFixed(1)})`);if(k%3===0)u.setAttribute('class','sway');g.appendChild(u)}};
+plant('grass',140,.5,1.05,7);plant('grass2',70,.35,.75,31);
+const cat=document.getElementById('cat');[[140,96],[420,92],[760,98],[1010,94]].forEach(([x,y])=>{cat.insertAdjacentHTML('beforeend',`<g class="sway"><path d="M${x} ${y+12} L${x+1} ${y-50}" stroke="#4b6b3a" stroke-width="2"/><rect x="${x-3}" y="${y-48}" width="7" height="22" rx="3.5"/></g>`)});
+render();
+}
+</script>
+</body>
+</html>
